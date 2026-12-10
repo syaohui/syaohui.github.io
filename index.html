@@ -4,109 +4,476 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yaohui Shu</title>
-  <meta name="description" content="Yaohui Shu, Ph.D. candidate in Applied Mathematics and Statistics at Stony Brook University. Causal inference, stochastic modeling, large-scale simulation, physics-informed machine learning, and LLM-based AI agents for complex systems." />
-  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Yaohui Shu, Ph.D. candidate in Applied Mathematics and Statistics at Stony Brook University. Causal inference, stochastic modeling and direct numerical simulation of aerosol-cloud-turbulence interactions, with simulation projects on limit order books and risk modeling." />
+  <meta name="color-scheme" content="light" />
+  <script>document.documentElement.classList.add("js");</script>
   <link rel="preload" href="fonts/lmroman10-regular.woff" as="font" type="font/woff" crossorigin />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preload" href="fonts/lm-math.woff" as="font" type="font/woff" crossorigin />
+  <link rel="stylesheet" href="css/site.css" />
 </head>
 <body>
-  <div class="page">
+  <a class="skip" href="#research">Skip to the dissertation</a>
 
-    <aside class="menu" aria-label="Site menu">
-      <p class="who"><a href="index.html">Yaohui Shu</a></p>
-      <nav>
-        <ul>
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="bio.html">Bio</a></li>
-        </ul>
-        <h4>Research</h4>
-        <ul>
-          <li><a href="research.html">Topics</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="talks.html">Talks</a></li>
-        </ul>
-        <h4>Teaching</h4>
-        <ul>
-          <li><a href="teaching.html">Courses</a></li>
-        </ul>
-        <h4>Documents</h4>
-        <ul>
-          <li><a class="ext" href="Yaohui_Shu_CV.pdf" target="_blank" rel="noopener">CV</a></li>
-          <li><a class="ext" href="Yaohui_Shu_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
-        </ul>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top">Yaohui Shu</a>
+      <nav aria-label="Sections">
+        <a href="#research">Dissertation</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#news">News</a>
+        <a class="cv" href="https://syaohui.github.io/Yaohui_Shu_CV.pdf" target="_blank" rel="noopener">CV</a>
       </nav>
-    </aside>
+    </div>
+  </header>
 
-    <main class="sheet">
-      <div class="content">
-        <header class="title">
-          <h1>Yaohui Shu</h1>
-          <div class="rules" aria-hidden="true"></div>
-          <div class="profile">
-            <figure class="photo">
-              <div class="frame"><div class="inner">
-                <img src="photo.jpg" alt="Yaohui Shu" width="773" height="683" />
-              </div></div>
-            </figure>
-            <div class="info">
-              <p class="role">Ph.D. Candidate</p>
-              <p><a href="https://www.stonybrook.edu/commcms/ams/" target="_blank" rel="noopener">Department of Applied Mathematics and Statistics</a></p>
-              <p><a href="https://www.stonybrook.edu/" target="_blank" rel="noopener">Stony Brook University</a></p>
-              <p class="gap formerly">Formerly Graduate Research Assistant, Brookhaven National Laboratory (2024 to 2026)</p>
-              <p class="gap tt"><a href="mailto:yaohui.research@gmail.com">yaohui.research@gmail.com</a></p>
-              <p class="tt"><a href="mailto:yaohui.shu@stonybrook.edu">yaohui.shu@stonybrook.edu</a></p>
-              <p class="links"><a href="https://scholar.google.com/citations?user=wj_oSu0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://github.com/syaohui" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/yaohui-jacob-shu/" target="_blank" rel="noopener">LinkedIn</a><a href="https://orcid.org/0009-0008-2809-6530" target="_blank" rel="noopener">ORCID</a></p>
+  <section class="intro" id="top">
+    <div class="wrap">
+      <div class="intro-text">
+        <div class="who">
+          <img class="avatar" src="media/avatar.jpg" alt="Portrait of Yaohui Shu" width="76" height="76" />
+          <div>
+            <h1>Yaohui Shu</h1>
+            <p class="role">Ph.D. candidate, Applied Mathematics and Statistics, Stony Brook University<br />Graduate research assistant at Brookhaven National Laboratory, 2024 to 2026</p>
+          </div>
+        </div>
+        <p class="lede">My dissertation uncovers causal mechanisms of aerosol-cloud-turbulence interactions. Radar and lidar
+          record only a few signals from a real cloud, and no standard instrument measures the supersaturation that drives droplet
+          growth. So I work mainly with <em>direct numerical simulations</em>, which record every variable, and develop
+          <em>causal inference</em> methods for them. I trust a method only after it recovers an answer that theory fixes, in closed
+          form from my <em>stochastic models</em> or from the governing equations.</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Looking for Summer 2027 internships and full-time roles in quantitative research, data science and machine learning research.</p>
+        <ul class="links">
+          <li><a class="primary" href="https://syaohui.github.io/Yaohui_Shu_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+          <li><a href="https://syaohui.github.io/Yaohui_Shu_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          <li><a href="https://scholar.google.com/citations?user=wj_oSu0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <span class="ext" aria-hidden="true">&#8599;</span></a></li>
+          <li><a href="https://github.com/syaohui" target="_blank" rel="noopener">GitHub <span class="ext" aria-hidden="true">&#8599;</span></a></li>
+          <li><a href="https://www.linkedin.com/in/yaohui-jacob-shu/" target="_blank" rel="noopener">LinkedIn <span class="ext" aria-hidden="true">&#8599;</span></a></li>
+          <li><a href="mailto:yaohui.research@gmail.com">Email</a></li>
+        </ul>
+      </div>
+
+      <figure class="hero-fig">
+        <canvas id="hero-gl" role="img" aria-label="Live 3D simulation: 900 cloud droplets carried by a turbulent flow in a box. Droplets in rising air are blue and grow; droplets in sinking air are orange and shrink. Each droplet leaves a short trail."></canvas>
+        <img class="still" src="media/hero_still.jpg" alt="Still image of cloud droplets in a turbulent flow" width="564" height="600" loading="lazy" />
+        <figcaption class="hero-cap">
+          <span class="live">Live</span>
+          <span>Droplets ride a turbulent flow; drag to turn.</span>
+          <span class="legend-bar"><span>shrinking</span><span class="bar" aria-hidden="true"></span><span>growing</span></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <main>
+    <section class="block" id="research">
+      <div class="wrap">
+        <p class="eyebrow">Dissertation</p>
+        <h2 class="thesis">Uncovering Causal Mechanisms of Aerosol-Cloud-Turbulence Interactions Using Physics- and Data-Driven Methods</h2>
+        <p class="thesis-meta">Ph.D. in Applied Mathematics and Statistics, Stony Brook University, expected May 2027. Its core grew out of
+          my work at Brookhaven National Laboratory from 2024 to 2026, supported by the DOE Atmospheric System Research Program and a
+          Brookhaven LDRD project.</p>
+        <p class="section-lede">Aerosols, cloud droplets and turbulence act on each other on scales from kilometers down to
+          millimeters. The couplings are nonlinear and run in both directions. Knowing which links are causal, and how strong each
+          one is, can inform how weather and climate models represent clouds. Real clouds cannot settle this, so my dissertation
+          works mainly with simulated data and builds causal inference methods for it.</p>
+
+        <div class="pipeline">
+          <div class="steps">
+            <article class="step reveal">
+              <p class="step-k"><span class="n">1</span>the limit</p>
+              <svg class="step-art" viewBox="0 0 300 150" role="img" aria-label="Sketch: a radar beam passes through a cloud, while a lidar beam fades out a short way into it. Each records a few signals along its beam. The supersaturation S minus 1 inside the cloud carries a question mark."><defs><linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1d4ed8" stop-opacity="0.22" /><stop offset="1" stop-color="#1d4ed8" stop-opacity="0.03" /></linearGradient><linearGradient id="beam-l" gradientUnits="userSpaceOnUse" x1="0" y1="125" x2="0" y2="64"><stop offset="0" stop-color="#1d4ed8" stop-opacity="0.24" /><stop offset="0.55" stop-color="#1d4ed8" stop-opacity="0.16" /><stop offset="1" stop-color="#1d4ed8" stop-opacity="0" /></linearGradient></defs><path d="M78,86 C58,86 52,66 70,60 C66,42 88,32 104,42 C110,22 142,16 154,34 C164,18 196,20 200,40 C216,34 238,46 232,64 C248,68 244,86 226,86 Z" fill="#fff" stroke="#0f1420" stroke-width="1.2" stroke-linejoin="round" /><polygon points="107,125 113,125 119,16 101,16" fill="url(#beam)" /><polygon points="187,125 193,125 196,64 184,64" fill="url(#beam-l)" /><line x1="110" y1="124" x2="110" y2="16" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="3 3" /><line x1="190" y1="124" x2="190" y2="72" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.7" /><g fill="#1d4ed8"><circle cx="110" cy="74" r="2.6" /><circle cx="110" cy="52" r="2.6" /><circle cx="190" cy="80" r="2.6" /></g><text x="160" y="57" text-anchor="middle"><tspan class="m mid">S</tspan><tspan class="r mid"> &#8722; 1</tspan><tspan class="q big-q"> ?</tspan></text><line x1="40" y1="134" x2="260" y2="134" stroke="#c3cad6" /><rect x="102" y="125" width="16" height="9" rx="2" fill="#fff" stroke="#0f1420" /><rect x="182" y="125" width="16" height="9" rx="2" fill="#fff" stroke="#0f1420" /><text x="110" y="149" text-anchor="middle" class="lab-c">radar</text><text x="190" y="149" text-anchor="middle" class="lab-c">lidar</text></svg>
+              <h3>What instruments see</h3>
+              <p>Radar and lidar record only a few signals, such as echo strength and Doppler velocity, and cloud properties are
+                inferred from them. Lidar light is lost a short way into a water cloud. Droplets grow by condensation at a rate set by
+                the supersaturation <var>S</var>&nbsp;&minus;&nbsp;1, where <var>S</var> is the saturation ratio (dimensionless). In a
+                cloud, <var>S</var>&nbsp;&minus;&nbsp;1 is usually a fraction of a percent, and no standard instrument measures it
+                directly.</p>
+            </article>
+            <article class="step reveal">
+              <p class="step-k"><span class="n">2</span>the data</p>
+              <svg class="step-art" viewBox="0 0 300 150" role="img" aria-label="Sketch: a periodic simulation box whose top face shows the vorticity of a 3D ABC flow from my solver. Every variable is known at every grid point."><polygon points="96.3,43 150,74 150,136 96.3,105" fill="#eef2f9" /><polygon points="150,74 203.7,43 203.7,105 150,136" fill="#e1e7f1" /><g stroke="#0f1420" stroke-opacity="0.13" stroke-width="0.7"><line x1="105.2" y1="48.2" x2="105.2" y2="110.2" /><line x1="96.3" y1="53.3" x2="150" y2="84.3" /><line x1="158.9" y1="68.8" x2="158.9" y2="130.8" /><line x1="150" y1="84.3" x2="203.7" y2="53.3" /><line x1="114.2" y1="53.3" x2="114.2" y2="115.3" /><line x1="96.3" y1="63.7" x2="150" y2="94.7" /><line x1="167.9" y1="63.7" x2="167.9" y2="125.7" /><line x1="150" y1="94.7" x2="203.7" y2="63.7" /><line x1="123.2" y1="58.5" x2="123.2" y2="120.5" /><line x1="96.3" y1="74" x2="150" y2="105" /><line x1="176.8" y1="58.5" x2="176.8" y2="120.5" /><line x1="150" y1="105" x2="203.7" y2="74" /><line x1="132.1" y1="63.7" x2="132.1" y2="125.7" /><line x1="96.3" y1="84.3" x2="150" y2="115.3" /><line x1="185.8" y1="53.3" x2="185.8" y2="115.3" /><line x1="150" y1="115.3" x2="203.7" y2="84.3" /><line x1="141.1" y1="68.8" x2="141.1" y2="130.8" /><line x1="96.3" y1="94.7" x2="150" y2="125.7" /><line x1="194.8" y1="48.2" x2="194.8" y2="110.2" /><line x1="150" y1="125.7" x2="203.7" y2="94.7" /></g><image href="media/dns_abc_slice.jpg" width="234" height="234" preserveAspectRatio="none" transform="matrix(0.22949 -0.13248 0.22949 0.13248 96.3 43)" /><polygon points="96.3,43 150,12 203.7,43 203.7,105 150,136 96.3,105" fill="none" stroke="#0f1420" stroke-width="1.1" stroke-linejoin="round" /><polyline points="96.3,43 150,74 203.7,43" fill="none" stroke="#0f1420" stroke-width="1.1" stroke-linejoin="round" /><line x1="150" y1="74" x2="150" y2="136" stroke="#0f1420" stroke-width="1.1" /></svg>
+              <h3>Direct numerical simulation</h3>
+              <p>A direct numerical simulation (DNS) solves the governing equations down to the smallest eddies, with no turbulence
+                model. Every variable is known at every point, so DNS is the most complete stand-in for real cloud data. It covers a
+                far smaller range of eddy sizes than a real cloud, where eddies run from about 100&nbsp;m down to about 1&nbsp;mm. I
+                wrote my own solvers in Python and CUDA.</p>
+              <ul class="chips">
+                <li><a href="#causal-dns">Flows from my solvers</a></li>
+              </ul>
+            </article>
+            <article class="step reveal">
+              <p class="step-k"><span class="n">3</span>the inference</p>
+              <svg class="step-art" viewBox="0 0 300 150" role="img" aria-label="Sketch of a causal graph: turbulence acts on S, aerosol acts on droplets, and S and droplets act on each other. Each arrow carries a question mark: is the link causal, and how strong is it?"><defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f1420" /></marker></defs><g fill="#fff" stroke="#0f1420" stroke-width="1.2"><rect x="20" y="22" width="112" height="32" rx="16" /><rect x="20" y="96" width="112" height="32" rx="16" /><circle cx="226" cy="38" r="18" /><rect x="180" y="96" width="92" height="32" rx="16" /></g><text x="76" y="43" text-anchor="middle" class="lab-c ink">turbulence</text><text x="76" y="117" text-anchor="middle" class="lab-c ink">aerosol</text><text x="226" y="46" text-anchor="middle" class="m big">S</text><text x="226" y="117" text-anchor="middle" class="lab-c ink">droplets</text><g stroke="#0f1420" stroke-width="1.4" marker-end="url(#ah-ink)"><line x1="134" y1="38" x2="204" y2="38" /><line x1="134" y1="112" x2="176" y2="112" /><line x1="219" y1="58" x2="219" y2="93" /><line x1="233" y1="95" x2="233" y2="60" /></g><g class="q" text-anchor="middle"><text x="169" y="30">?</text><text x="155" y="104">?</text><text x="207" y="81">?</text><text x="246" y="81">?</text></g></svg>
+              <h3>Causal inference</h3>
+              <p>Which variable drives which, and how strongly? A passive record cannot verify a causal claim. In a simulation I can
+                also run randomized experiments and check each inferred link against the governing equations.</p>
+              <ul class="chips">
+                <li><a href="#causal-dns">Randomized causal learning</a> <span class="tag soft">In preparation, ICML 2027</span></li>
+                <li><a href="#feedback">Causal discovery with feedback</a> <span class="tag soft">Working paper</span></li>
+              </ul>
+            </article>
+          </div>
+          <article class="base reveal">
+            <svg class="causal" viewBox="0 0 300 118" role="img" aria-label="Diagram: the saturation ratio S drives the squared radius z, with positive information flow from S to z and zero flow from z to S">
+                <defs>
+                  <marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8" /></marker>
+                  <marker id="ah-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3acba" /></marker>
+                </defs>
+                <circle cx="56" cy="59" r="25" fill="#fff" stroke="#0f1420" stroke-width="1.3" />
+                <circle cx="244" cy="59" r="25" fill="#fff" stroke="#0f1420" stroke-width="1.3" />
+                <text x="56" y="67" text-anchor="middle" class="m big">S</text>
+                <text x="244" y="66" text-anchor="middle" class="m big">z</text>
+                <path d="M84,48 C120,30 180,30 216,48" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ah-blue)" />
+                <path d="M216,71 C180,89 120,89 84,71" fill="none" stroke="#a3acba" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ah-gray)" />
+                <text x="150" y="22" text-anchor="middle" class="m lab blue">T<tspan class="sb" dy="4">S&#8594;z</tspan><tspan dy="-4"> &gt; 0</tspan></text>
+                <text x="150" y="110" text-anchor="middle" class="m lab gray">T<tspan class="sb" dy="4">z&#8594;S</tspan><tspan dy="-4"> = 0</tspan></text>
+              </svg>
+            <div class="base-text">
+              <p class="step-k">the ground truth</p>
+              <h3>Physics-driven models</h3>
+              <p>Stochastic models of droplet growth, feedback and mixing carry the physics. In the published model, the information
+                flow <var>T</var> (nat&nbsp;s<sup>&minus;1</sup>) from <var>S</var> to the squared radius <var>z</var>
+                (&micro;m<sup>2</sup>) has a closed form, and the flow back is zero. These models serve as ground truth for causal
+                discovery. The live model below runs the published one.</p>
+            </div>
+            <ul class="chips">
+              <li><a href="#explorer">Stochastic condensation with information flow</a> <span class="tag pub">GRL 2026</span></li>
+              <li><a href="#two-way">Two-way coupling and activation</a> <span class="tag soft">In preparation, GRL</span></li>
+              <li><a href="#maxent">Maximum entropy and Langevin dynamics</a> <span class="tag soft">In preparation, PRX</span></li>
+              <li><a href="#mixing">Entrainment-mixing</a> <span class="tag soft">In preparation, JAS</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <article class="feature reveal" id="explorer">
+          <div class="feature-head">
+            <h3>Stochastic condensation with information flow</h3>
+            <div class="meta">
+              <span class="tag pub">GRL 2026</span>
+              <span class="textlinks">
+                <a href="https://doi.org/10.1029/2026GL123056" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/syaohui/stochastic_condensation_info_flow" target="_blank" rel="noopener">Code</a>
+                <a href="https://doi.org/10.5281/zenodo.22089240" target="_blank" rel="noopener">Data</a>
+              </span>
             </div>
           </div>
-        </header>
+          <p class="sub">12,000 droplets, each driven by its own fluctuating saturation ratio, run live in your browser. As the
+            spectrum broadens, the information flow from the saturation ratio to droplet size falls along the closed form derived in
+            the paper. Move the correlation rate <var>&gamma;</var> (s<sup>&minus;1</sup>) and the standard deviation
+            <var>&sigma;</var><sub><var>S</var></sub> of the saturation ratio (dimensionless) and watch both.</p>
 
-        <section>
-          <h2>Introduction</h2>
-          <p>
-            I am a Ph.D. candidate in the Department of Applied Mathematics and Statistics at Stony Brook University.
-            I build stochastic models, large simulations, and causal inference methods for complex systems, and I
-            combine them with physics-informed machine learning and LLM-based AI agents. From 2024 to 2026 I was a graduate research
-            assistant at Brookhaven National Laboratory. I am looking for Summer 2027 internships and full-time roles
-            in quantitative research, data science, and machine learning research.
-          </p>
-          <p class="more"><a href="bio.html">Full biography</a></p>
-        </section>
+          <div class="plots">
+            <figure class="plot">
+              <canvas id="waterfall" role="img" aria-label="Droplet size spectra every 20 seconds, stacked in time, with the newest in front and the closed form as a dashed line"></canvas>
+              <figcaption>Size spectrum every 20 s, newest in front, with the live one in blue. Dashed: closed form without
+                evaporation. Drag to turn.</figcaption>
+            </figure>
+            <figure class="plot">
+              <canvas id="flow" role="img" aria-label="Log-log plot of the information flow from the saturation ratio to the squared radius against time: ensemble estimates with standard-error bars along the closed-form curve, between the limits 3/(2t) and 1/(2t)"></canvas>
+              <figcaption>Information flow <var>T</var><sub><var>S</var>&rarr;<var>z</var></sub> (nat&nbsp;s<sup>&minus;1</sup>) from the
+                saturation ratio <var>S</var> to the squared radius <var>z</var>. Dots: estimate from covariances across the droplets,
+                with bars of one standard error. An open dot at the bottom marks an estimate at or below zero. Line: closed form. Dashed: its limits 3/(2<var>t</var>) and 1/(2<var>t</var>).</figcaption>
+            </figure>
+          </div>
 
-        <section>
-          <h2>Research</h2>
-          <p>
-            My work asks why cloud droplet size distributions are broader than classical condensation theory predicts,
-            and what drives what inside the coupled system of turbulence, water vapor, and droplets. I build minimal
-            stochastic models of droplet growth, derive what can be derived exactly, and test those results against
-            large Monte Carlo ensembles. Newer work learns cause and effect directly from turbulence simulations,
-            develops causal discovery methods for systems with feedback and unobserved drivers, and builds an
-            LLM-based AI agent that designs and checks fluid simulations.
-          </p>
-          <p class="more"><a href="research.html">Research topics</a> &nbsp; <a href="publications.html">Publications</a></p>
-        </section>
+          <div class="controls">
+            <div class="ctl">
+              <label for="gamma"><span>Correlation rate <var>&gamma;</var></span><output id="gamma-out" for="gamma">0.10&nbsp;s<sup>&minus;1</sup></output></label>
+              <input type="range" id="gamma" min="0" max="1000" step="1" />
+            </div>
+            <div class="ctl">
+              <label for="sigma"><span>Standard deviation <var>&sigma;</var><sub><var>S</var></sub></span><output id="sig-out" for="sigma">0.0050</output></label>
+              <input type="range" id="sigma" min="10" max="100" step="1" />
+            </div>
+            <div class="btnrow">
+              <button type="button" class="btn" id="g-low"><var>&gamma;</var> = 0.1&nbsp;s<sup>&minus;1</sup></button>
+              <button type="button" class="btn" id="g-high"><var>&gamma;</var> = 10&nbsp;s<sup>&minus;1</sup></button>
+              <button type="button" class="btn" id="play" aria-pressed="false">Pause</button>
+              <button type="button" class="btn" id="restart">Restart</button>
+            </div>
+            <div class="readout" id="readout" aria-live="off"></div>
+          </div>
 
-        <section>
-          <h2>News</h2>
-          <ul class="news">
-            <li><span class="date">2026.09</span><span class="tag">paper</span><span class="body"><a href="https://doi.org/10.1029/2026GL123056" target="_blank" rel="noopener">Stochastic condensation with information flow for causality analysis</a> is published in <em>Geophysical Research Letters</em>.</span></li>
-            <li><span class="date">2026.08</span><span class="tag">teaching</span><span class="body">Teaching assistant for <a href="teaching.html">AMS 595, Fundamentals of Computing</a>, at Stony Brook University.</span></li>
-            <li><span class="date">2026.01</span><span class="tag">talk</span><span class="body">Co-authored presentation on a generalized stochastic model of microphysical fluctuations at the 106th AMS Annual Meeting.</span></li>
-            <li><span class="date">2025.12</span><span class="tag">poster</span><span class="body">First-author poster at AGU Fall Meeting 2025 (A21B-2034), plus a co-authored abstract on entrainment-mixing and droplet clustering (A21B-203).</span></li>
-            <li><span class="date">2025</span><span class="tag">milestone</span><span class="body">Advanced to Ph.D. candidacy, Fall 2025.</span></li>
-          </ul>
-        </section>
+          <div class="notes">
+            <div>
+              <h4>The model</h4>
+              <p>A droplet of radius <var>r</var> (&micro;m) has squared radius <var>z</var> = <var>r</var><sup>2</sup>
+                (&micro;m<sup>2</sup>), which grows as d<var>z</var>/d<var>t</var> = <var>k</var>(<var>S</var> &minus; 1) with the growth rate
+                coefficient <var>k</var> = 167.8&nbsp;&micro;m<sup>2</sup>&#8239;s<sup>&minus;1</sup> and time <var>t</var> (s). The saturation ratio
+                <var>S</var> (dimensionless) is an Ornstein-Uhlenbeck process around its mean <span class="ov"><var>S</var></span> = 1,
+                with standard deviation <var>&sigma;</var><sub><var>S</var></sub> and correlation rate <var>&gamma;</var>, so it
+                remembers its past for about 1/<var>&gamma;</var>. Every droplet starts at <var>r</var> = 10&nbsp;&micro;m with
+                <var>S</var> = <span class="ov"><var>S</var></span>, as in the paper. Updates are exact, so the only error is sampling
+                error.</p>
+            </div>
+            <div>
+              <h4>Information flow</h4>
+              <p>The information flow <var>T</var><sub><var>S</var>&rarr;<var>z</var></sub> (nat&nbsp;s<sup>&minus;1</sup>) measures how
+                strongly <var>S</var> drives <var>z</var>, in the formalism of Liang (2014). The paper derives it in closed form. It
+                falls as 3/(2<var>t</var>) while <var>S</var> still remembers its start and as 1/(2<var>t</var>) once it has
+                forgotten, and it does not depend on <var>&sigma;</var><sub><var>S</var></sub>. The reverse flow
+                <var>T</var><sub><var>z</var>&rarr;<var>S</var></sub> is zero. Its estimate in the readout, averaged over the recent
+                part of the run, is typically a few percent of the forward flow. The
+                correlation <var>&rho;</var> (dimensionless) between <var>z</var> and <var>S</var> is the same in both directions, so it
+                cannot tell cause from effect.</p>
+            </div>
+            <div>
+              <h4>Evaporation, not a floor</h4>
+              <p>A droplet whose <var>z</var> reaches zero has evaporated. It leaves the spectrum and is counted, so nothing piles up
+                at a minimum size. The dashed spectrum and the information flow use the unconstrained <var>z</var>, the setting of the
+                closed forms. The paper instead holds liquid water and droplet number fixed, which sets
+                <span class="ov"><var>S</var></span> just below 1. The relative dispersion <var>&epsilon;</var> (dimensionless) is the
+                standard deviation of <var>r</var> over its mean.</p>
+            </div>
+          </div>
+        </article>
 
-        <section>
-          <h2>Contact</h2>
-          <dl class="contact">
-            <dt>Email</dt><dd class="tt"><a href="mailto:yaohui.research@gmail.com">yaohui.research@gmail.com</a></dd>
-            <dt>Academic</dt><dd class="tt"><a href="mailto:yaohui.shu@stonybrook.edu">yaohui.shu@stonybrook.edu</a></dd>
-            <dt>Address</dt><dd>Department of Applied Mathematics and Statistics, Stony Brook University, Stony Brook, NY 11794</dd>
-          </dl>
-        </section>
+        <div class="row reveal" id="causal-dns">
+          <div class="row-media">
+            <div class="tabs" role="tablist" aria-label="Flows">
+              <button type="button" role="tab" id="tab-abc" aria-selected="true" aria-controls="panel-abc">ABC flow</button>
+              <button type="button" role="tab" id="tab-rb" aria-selected="false" aria-controls="panel-rb" tabindex="-1">Convection</button>
+              <button type="button" role="tab" id="tab-kol" aria-selected="false" aria-controls="panel-kol" tabindex="-1">Kolmogorov flow</button>
+            </div>
+            <div id="panel-abc" role="tabpanel" aria-labelledby="tab-abc">
+              <div class="frame"><img src="media/movie_abc_poster.png" data-gif="media/movie_abc.webp" alt="3D ABC flow: vorticity on a horizontal slice and the log energy of three scale bands over time" width="720" height="320" /></div>
+              <p class="media-cap">3D ABC flow. Vorticity magnitude on a horizontal slice, with the log energy of the forced, intermediate and small scales.</p>
+            </div>
+            <div id="panel-rb" role="tabpanel" aria-labelledby="tab-rb" hidden>
+              <div class="frame"><img src="media/movie_convection_poster.png" data-gif="media/movie_convection.webp" alt="Rayleigh-Benard convection: temperature and streamlines, with the Nusselt number and shear over time" width="720" height="340" /></div>
+              <p class="media-cap">Rayleigh-B&eacute;nard convection. Temperature and streamlines through a shear phase and a burst, with the Nusselt number (heat transport, dimensionless) and the mean shear.</p>
+            </div>
+            <div id="panel-kol" role="tabpanel" aria-labelledby="tab-kol" hidden>
+              <div class="frame"><img src="media/movie_kolmogorov_poster.png" data-gif="media/movie_kolmogorov.webp" alt="2D Kolmogorov flow: vorticity and dissipation through a burst" width="720" height="320" /></div>
+              <p class="media-cap">2D Kolmogorov flow. Vorticity through a burst, with the dissipation crossing a burst threshold.</p>
+            </div>
+          </div>
+          <div class="row-text">
+            <span class="tag soft">In preparation, ICML 2027</span>
+            <h3>Randomized causal learning on turbulence simulations</h3>
+            <p>Small random kicks turn one simulation into many randomized trials. Gradient-boosted drift models trained on earlier
+              blocks give out-of-sample effect estimates, and Bonferroni-adjusted block Student-t intervals covered every true
+              effect across six flows, with no wrong labels.</p>
+            <p>Nine observational methods, including Granger regression and transfer entropy, are misled on these flows by the
+              scales they do not measure. Sampling faster in time does not remove this confounding.</p>
+            <p>The flows come from my pseudo-spectral Navier-Stokes and convection solvers, written in Python and CUDA.</p>
+          </div>
+        </div>
+
+        <div class="cards2">
+          <article class="card reveal" id="two-way">
+            <span class="tag soft">In preparation, GRL</span>
+            <h3>Two-way coupling and activation</h3>
+            <p>Growing droplets use up vapor and release latent heat. This feedback cuts the variance and the memory of the
+              saturation ratio by the factor 1&nbsp;+&nbsp;Da, where the Damk&ouml;hler number Da (dimensionless) is the ratio of the
+              mixing time to the phase relaxation time. At fixed variance, longer memory activates far more aerosol.</p>
+          </article>
+          <article class="card reveal" id="maxent">
+            <span class="tag soft">In preparation, PRX</span>
+            <h3>Maximum entropy and Langevin dynamics</h3>
+            <p>White-noise stochastic condensation and maximum-entropy theory predict different spectra. One hypothesis, that
+              droplets share the conserved quantity equally, makes the maximum-entropy spectrum the stationary state at every order.
+              Memory in the saturation ratio brings every order to the maximum-entropy width.</p>
+          </article>
+          <article class="card reveal" id="mixing">
+            <span class="tag soft">In preparation, JAS</span>
+            <h3>Entrainment-mixing</h3>
+            <p>Dry air mixed into a cloud can evaporate some droplets completely or shrink all of them a little. The model takes both
+              pathways to the same liquid water content and shows that they leave different spectra and different mixing-degree
+              trajectories. A general mixing operator covers the range between the two limits.</p>
+          </article>
+          <article class="card reveal" id="feedback">
+            <span class="tag soft">Working paper</span>
+            <h3>Causal discovery with feedback</h3>
+            <p>Turbulent clouds break two standard assumptions of causal discovery: an acyclic graph and fully measured causes. This
+              method learns partial ancestral graphs from records with feedback and unmeasured drivers, and measures causal strength
+              by a relative entropy rate with a closed form from Girsanov's theorem.</p>
+          </article>
+        </div>
       </div>
-    </main>
-  </div>
-  <script src="site.js"></script>
+    </section>
+
+    <section class="block" id="projects">
+      <div class="wrap">
+        <p class="eyebrow">Projects</p>
+        <h2>Open quantitative finance projects</h2>
+        <p class="section-lede">Two public repositories, each with ten slide decks and the code behind every number. Every figure is a
+          simulation, and every closed form is checked against an independent computation. The animations below come from the
+          repositories.</p>
+
+        <article class="proj reveal" id="lob">
+          <div class="proj-head">
+            <div>
+              <h3>Stochastic limit order book</h3>
+              <p>Models of the order book, order flow, price impact and the liquidity provider's problem.</p>
+            </div>
+            <span class="textlinks"><a href="https://github.com/syaohui/stochastic_limit_order_book" target="_blank" rel="noopener">Repository</a></span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Order book animations">
+            <button type="button" role="tab" id="tab-lob1" aria-selected="true" aria-controls="panel-lob1">Order book</button>
+            <button type="button" role="tab" id="tab-lob2" aria-selected="false" aria-controls="panel-lob2" tabindex="-1">Hawkes cascade</button>
+            <button type="button" role="tab" id="tab-lob3" aria-selected="false" aria-controls="panel-lob3" tabindex="-1">Queue race</button>
+            <button type="button" role="tab" id="tab-lob4" aria-selected="false" aria-controls="panel-lob4" tabindex="-1">Market maker</button>
+            <button type="button" role="tab" id="tab-lob5" aria-selected="false" aria-controls="panel-lob5" tabindex="-1">Book in 3D</button>
+          </div>
+          <div id="panel-lob1" role="tabpanel" aria-labelledby="tab-lob1">
+            <div class="frame"><img src="media/lob_a1_order_book_poster.png" data-gif="media/lob_a1_order_book.gif" alt="A simulated limit order book over one minute: a liquidity map of asks and bids by price and time, and the depth profile" width="1080" height="450" loading="lazy" /></div>
+            <p class="media-cap">A Markovian order book of the Cont-Stoikov-Talreja type over one minute. The liquidity map fills in from the left while the depth profile on the right changes with every limit order, cancellation and market order.</p>
+          </div>
+          <div id="panel-lob2" role="tabpanel" aria-labelledby="tab-lob2" hidden>
+            <div class="frame"><img src="media/lob_a3_hawkes_cascade_poster.png" data-gif="media/lob_a3_hawkes_cascade.gif" alt="A Hawkes process in cluster form: events by generation over time, and the intensity over time" width="1080" height="510" loading="lazy" /></div>
+            <p class="media-cap">One Hawkes path in its cluster form. Immigrant events arrive, each event triggers children, and the intensity jumps and decays back toward its baseline rate.</p>
+          </div>
+          <div id="panel-lob3" role="tabpanel" aria-labelledby="tab-lob3" hidden>
+            <div class="frame"><img src="media/lob_a2_queue_race_poster.png" data-gif="media/lob_a2_queue_race.gif" alt="Random walks of the best bid and ask queue sizes, and the share of walks that end with a price rise or fall" width="1080" height="450" loading="lazy" /></div>
+            <p class="media-cap">Copies of the balanced best-queue model start from 5 bids and 3 asks. Each walk stops when a queue empties, and the share that ends with a price rise climbs to the exact probability.</p>
+          </div>
+          <div id="panel-lob4" role="tabpanel" aria-labelledby="tab-lob4" hidden>
+            <div class="frame"><img src="media/lob_a4_market_maker_poster.png" data-gif="media/lob_a4_market_maker.gif" alt="A market maker quoting around a random mid price: quotes, fills, inventory and the profit distribution" width="1080" height="495" loading="lazy" /></div>
+            <p class="media-cap">Optimal quotes of Gu&eacute;ant, Lehalle and Fernandez-Tapia around a random mid price, with the fills and the inventory of one path and the profit across many paths.</p>
+          </div>
+          <div id="panel-lob5" role="tabpanel" aria-labelledby="tab-lob5" hidden>
+            <div class="frame narrow"><img src="media/lob_book_3d_poster.png" data-gif="media/lob_book_3d.webp" alt="Limit order book depth in 3D, turning in space" width="750" height="575" loading="lazy" /></div>
+            <p class="media-cap">19 snapshots of the depth profile, two seconds apart, as a 3D stack that turns in space.</p>
+          </div>
+        </article>
+
+        <article class="proj reveal" id="risk">
+          <div class="proj-head">
+            <div>
+              <h3>Stochastic risk modeling</h3>
+              <p>Simulation for risk modeling and model validation: market, credit, counterparty and operational risk.</p>
+            </div>
+            <span class="textlinks"><a href="https://github.com/syaohui/stochastic_risk_modeling" target="_blank" rel="noopener">Repository</a></span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Risk animations">
+            <button type="button" role="tab" id="tab-risk1" aria-selected="true" aria-controls="panel-risk1">Monte Carlo VaR</button>
+            <button type="button" role="tab" id="tab-risk2" aria-selected="false" aria-controls="panel-risk2" tabindex="-1">Credit defaults</button>
+            <button type="button" role="tab" id="tab-risk3" aria-selected="false" aria-controls="panel-risk3" tabindex="-1">Exposure</button>
+            <button type="button" role="tab" id="tab-risk4" aria-selected="false" aria-controls="panel-risk4" tabindex="-1">Operational losses</button>
+            <button type="button" role="tab" id="tab-risk5" aria-selected="false" aria-controls="panel-risk5" tabindex="-1">Stress scenarios</button>
+          </div>
+          <div id="panel-risk1" role="tabpanel" aria-labelledby="tab-risk1">
+            <div class="frame"><img src="media/risk_a1_monte_carlo_var_poster.png" data-gif="media/risk_a1_monte_carlo_var.gif" alt="Monte Carlo return paths over ten days, the histogram of ten-day returns, and the VaR and ES estimates" width="1080" height="450" loading="lazy" /></div>
+            <p class="media-cap">GARCH paths with Student-t shocks grow over ten days. Then the number of paths grows while the histogram of 10-day returns and the estimates of value at risk (VaR) and expected shortfall (ES) settle. Between the simulated daily closes, each path is drawn as a Brownian bridge with that day's volatility. The estimates use the closes only.</p>
+          </div>
+          <div id="panel-risk2" role="tabpanel" aria-labelledby="tab-risk2" hidden>
+            <div class="frame"><img src="media/risk_a2_credit_defaults_poster.png" data-gif="media/risk_a2_credit_defaults.gif" alt="A credit portfolio: defaults among 400 obligors, the systematic factor, and the default count distribution" width="1080" height="450" loading="lazy" /></div>
+            <p class="media-cap">A portfolio of 400 obligors. Each frame shows the worst year of a block with its systematic factor and defaults, while the histogram of default counts converges to the exact binomial mixture.</p>
+          </div>
+          <div id="panel-risk3" role="tabpanel" aria-labelledby="tab-risk3" hidden>
+            <div class="frame"><img src="media/risk_a3_exposure_paths_poster.png" data-gif="media/risk_a3_exposure_paths.gif" alt="Swap value paths under the Hull-White model with expected exposure and potential future exposure" width="1080" height="450" loading="lazy" /></div>
+            <p class="media-cap">Values of a five-year payer swap under the Hull-White model, week by week: the paths, the expected exposure (EE), the potential future exposure (PFE) and the value distribution with its exposure part.</p>
+          </div>
+          <div id="panel-risk4" role="tabpanel" aria-labelledby="tab-risk4" hidden>
+            <div class="frame"><img src="media/risk_a4_operational_losses_poster.png" data-gif="media/risk_a4_operational_losses.gif" alt="Operational losses: one year's losses, the annual loss histogram and the 99.9 percent quantile" width="1080" height="450" loading="lazy" /></div>
+            <p class="media-cap">Simulated years of operational losses with lognormal sizes: one year's losses, the histogram of annual losses, and the running estimate of its 99.9% quantile.</p>
+          </div>
+          <div id="panel-risk5" role="tabpanel" aria-labelledby="tab-risk5" hidden>
+            <div class="frame narrow"><img src="media/risk_reverse_stress_3d_poster.png" data-gif="media/risk_reverse_stress_3d.webp" alt="Reverse stress test in 3D: scenario cloud, loss plane and most likely scenario" width="750" height="575" loading="lazy" /></div>
+            <p class="media-cap">A reverse stress test: a 3D cloud of risk-factor scenarios colored by portfolio loss, the plane of scenarios that lose 4 units, and the most likely of them.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="publications">
+      <div class="wrap">
+        <p class="eyebrow">Publications</p>
+        <h2>Papers and manuscripts</h2>
+        <ol class="pubs reveal">
+          <li>
+            <div><span class="tag pub">GRL 2026</span></div>
+            <div>
+              <span class="pt">Stochastic condensation with information flow for causality analysis</span>
+              <span class="pa"><b>Yaohui Shu</b>, Yangang Liu, Tao Zhang, Robert McGraw, Xiaolin Li</span>
+              <span class="pv"><i>Geophysical Research Letters</i>, 53(17), e2026GL123056, 2026. Open access.</span>
+              <span class="textlinks"><a href="https://doi.org/10.1029/2026GL123056" target="_blank" rel="noopener">Paper</a><a href="https://github.com/syaohui/stochastic_condensation_info_flow" target="_blank" rel="noopener">Code</a><a href="https://doi.org/10.5281/zenodo.22089240" target="_blank" rel="noopener">Data</a></span>
+            </div>
+          </li>
+          <li>
+            <div><span class="tag">PRX</span></div>
+            <div>
+              <span class="pt">Unification of Langevin-type stochastic condensation and entropy-based systems theory on cloud size distribution</span>
+              <span class="pa"><b>Yaohui Shu</b>, Yangang Liu, Xiaolin Li</span>
+              <span class="pv">For <i>Physical Review X</i>.</span>
+            </div>
+          </li>
+          <li>
+            <div><span class="tag">GRL</span></div>
+            <div>
+              <span class="pt">Two-way coupled stochastic condensation with turbulence-induced activation and deactivation</span>
+              <span class="pa"><b>Yaohui Shu</b>, Yangang Liu, Xiaolin Li</span>
+              <span class="pv">For <i>Geophysical Research Letters</i>.</span>
+            </div>
+          </li>
+          <li>
+            <div><span class="tag">ICML 2027</span></div>
+            <div>
+              <span class="pt">Randomized causal learning on direct numerical simulations</span>
+              <span class="pa"><b>Yaohui Shu</b>, Yangang Liu, Xiaolin Li</span>
+              <span class="pv">For <i>ICML 2027</i>.</span>
+            </div>
+          </li>
+          <li>
+            <div><span class="tag">JAS</span></div>
+            <div>
+              <span class="pt">A new stochastic condensation model for investigating turbulent entrainment-mixing processes</span>
+              <span class="pa"><b>Yaohui Shu</b>, Yangang Liu, Xiaolin Li</span>
+              <span class="pv">For <i>Journal of the Atmospheric Sciences</i>.</span>
+            </div>
+          </li>
+          <li>
+            <div><span class="tag">Working paper</span></div>
+            <div>
+              <span class="pt">Entropy-based causal discovery for spatiotemporal dynamical systems with feedback and unmeasured drivers</span>
+              <span class="pa"><b>Yaohui Shu</b></span>
+              <span class="pv">Methodology working paper.</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="news">
+      <div class="wrap two">
+        <div class="reveal">
+          <p class="eyebrow">News</p>
+          <h2>Recent</h2>
+          <ul class="news">
+            <li><time datetime="2026-09">2026.09</time><span>Paper on stochastic condensation with information flow published in <i>Geophysical Research Letters</i>.</span></li>
+            <li><time datetime="2026-08">2026.08</time><span>Teaching assistant for AMS 595, Fundamentals of Computing, at Stony Brook University.</span></li>
+            <li><time datetime="2026-01">2026.01</time><span>Co-authored presentation on a generalized stochastic model of microphysical fluctuations at the 106th AMS Annual Meeting.</span></li>
+            <li><time datetime="2025-12">2025.12</time><span>First-author poster at the AGU Fall Meeting 2025.</span></li>
+            <li><time datetime="2025">2025</time><span>Advanced to Ph.D. candidacy in Fall 2025.</span></li>
+          </ul>
+        </div>
+        <div class="reveal" id="contact">
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch</h2>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:yaohui.research@gmail.com">yaohui.research@gmail.com</a></li>
+            <li><span>Academic</span><a href="mailto:yaohui.shu@stonybrook.edu">yaohui.shu@stonybrook.edu</a></li>
+            <li><span>Code</span><a href="https://github.com/syaohui" target="_blank" rel="noopener">github.com/syaohui</a></li>
+            <li><span>Papers</span><a href="https://scholar.google.com/citations?user=wj_oSu0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><span>Profile</span><a href="https://www.linkedin.com/in/yaohui-jacob-shu/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><span>ORCID</span><a href="https://orcid.org/0009-0008-2809-6530" target="_blank" rel="noopener">0009-0008-2809-6530</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>Last updated December 10, 2026.</span>
+      <span><a href="classic/">The earlier version of this site</a> is kept as an archive.</span>
+    </div>
+  </footer>
+
+  <script src="js/hero.js"></script>
+  <script src="js/explorer.js"></script>
+  <script src="js/site.js"></script>
 </body>
 </html>
